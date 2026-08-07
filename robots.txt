@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /cis-login.html
+Disallow: /lantern-5.html
+Disallow: /lantern-config.js
