@@ -1,23 +1,76 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#181818">
-<title>CIS Secure Access</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#111111">
+  <title>CIS Secure Access</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="lantern.css">
 </head>
-<body class="secure-body">
-<main class="secure-shell">
-<section class="login-panel" aria-labelledby="login-title">
-<div class="secure-brand"><img src="assets/concordia-flag.png" alt="Confederacy of Concordia flag"><div><span>CIS Restricted Network</span><strong>Secure Government Archive</strong></div></div>
-<div class="classification-strip">RESTRICTED // AUTHORIZED PERSONNEL ONLY</div>
-<div class="login-copy"><span class="terminal-label">CIS NODE: CONCORDIA-L5</span><h1 id="login-title">Secure access</h1><p>Authenticate to request access to the encrypted Lantern Five presidential continuity archive.</p></div>
-<form id="cis-login-form" class="secure-form">
-<label>Operator ID<input id="cis-user" name="username" autocomplete="username" required spellcheck="false"></label>
-<label>Access phrase<input id="cis-pass" name="password" type="password" autocomplete="current-password" required></label>
-<button class="secure-button" type="submit">Authenticate</button>
-<p id="login-message" class="login-message" role="status" aria-live="polite"></p>
-</form>
-<div class="secure-footer"><span>Encrypted archive · 30 minute session</span><a href="index.html">Return to public portal</a></div>
-</section>
-</main>
-<script src="lantern-config.js"></script><script src="lantern-auth.js"></script>
-</body></html>
+<body class="secure-body l5-login-body">
+  <main class="secure-shell">
+    <section class="login-panel l5-login-panel" aria-labelledby="login-title">
+      <div class="login-scanline" aria-hidden="true"></div>
+
+      <div class="secure-brand">
+        <img src="assets/concordia-flag.png" alt="Confederacy of Concordia flag">
+        <div>
+          <span>CIS Restricted Network</span>
+          <strong>Concordia Continuity Directorate</strong>
+        </div>
+        <span class="node-light" title="Node online" aria-label="Node online"></span>
+      </div>
+
+      <div class="classification-strip">
+        <span>RESTRICTED // LANTERN CLEARANCE</span>
+        <span>NODE COC-L5</span>
+      </div>
+
+      <div class="login-grid">
+        <div class="login-copy">
+          <span class="terminal-label">CIS AUTHENTICATION GATEWAY</span>
+          <h1 id="login-title">Enter the archive.</h1>
+          <p>Authenticate to open the encrypted Lantern Five presidential continuity network.</p>
+
+          <div class="login-status-grid" aria-label="System status">
+            <div><span>Network</span><strong>ONLINE</strong></div>
+            <div><span>Encryption</span><strong>AES-256</strong></div>
+            <div><span>Session</span><strong>30 MIN</strong></div>
+          </div>
+        </div>
+
+        <form id="cis-login-form" class="secure-form">
+          <label>
+            Operator ID
+            <input id="cis-user" name="username" autocomplete="username" required spellcheck="false" placeholder="Enter assigned ID">
+          </label>
+          <label>
+            Access phrase
+            <input id="cis-pass" name="password" type="password" autocomplete="current-password" required placeholder="Enter access phrase">
+          </label>
+          <button class="secure-button" type="submit"><span>Authenticate</span></button>
+          <p id="login-message" class="login-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <details class="access-issuance">
+        <summary>How is access issued?</summary>
+        <div>
+          <p>This is not a public account system. Operator credentials are assigned directly by the site owner or CIS administrator to approved users.</p>
+          <p>The existence of the portal is public; the credentials are not intended to be discoverable on the public website.</p>
+        </div>
+      </details>
+
+      <div class="secure-footer">
+        <span>Unapproved access attempts are logged locally.</span>
+        <a href="index.html">Return to public portal</a>
+      </div>
+    </section>
+  </main>
+  <script src="lantern-config.js"></script>
+  <script src="lantern-auth.js"></script>
+</body>
+</html>

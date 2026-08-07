@@ -1,11 +1,61 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#181818">
-<title>Lantern Five Archive | CIS</title><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#111111">
+  <title>Lantern Five Command Archive | CIS</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="lantern.css">
 </head>
 <body class="secure-body archive-body">
-<header class="archive-header"><div><span class="archive-node">CIS // CONCORDIA</span><strong>Lantern Five Archive</strong></div><button id="cis-logout" type="button">Terminate session</button></header>
-<main id="archive-root" class="archive-shell"><div class="decrypting"><span class="decrypt-spinner"></span><p>Decrypting continuity archive…</p></div></main>
-<script src="lantern-config.js"></script><script src="lantern-auth.js"></script>
-</body></html>
+  <div id="l5-app" class="l5-app">
+    <header class="l5-topbar">
+      <button id="l5-menu" class="l5-menu-button" type="button" aria-label="Open archive navigation" aria-expanded="false">☰</button>
+      <div class="l5-topbrand">
+        <img src="assets/concordia-flag.png" alt="">
+        <div><span>CIS // CONCORDIA NODE</span><strong>Lantern Five Command Archive</strong></div>
+      </div>
+      <div class="l5-topstatus">
+        <span class="l5-online"><i></i> SECURE LINK</span>
+        <span id="l5-session-clock">SESSION --:--</span>
+        <button id="cis-logout" type="button">Terminate</button>
+      </div>
+    </header>
+
+    <aside id="l5-sidebar" class="l5-sidebar" aria-label="Lantern Five sections">
+      <div class="l5-clearance">
+        <span>AUTHORIZED OPERATOR</span>
+        <strong>LANTERN CLEARANCE</strong>
+        <small>COC-L5 / CONTINUITY</small>
+      </div>
+      <nav id="l5-nav" class="l5-nav"></nav>
+      <div class="l5-sidefoot">
+        <span>ARCHIVE BUILD</span>
+        <strong id="l5-build">--</strong>
+        <small>IDENTITY SEALED</small>
+      </div>
+    </aside>
+
+    <main id="archive-root" class="l5-main" tabindex="-1">
+      <div class="decrypting">
+        <span class="decrypt-spinner"></span>
+        <p>Decrypting presidential continuity archive…</p>
+        <div class="decrypt-bar"><span></span></div>
+      </div>
+    </main>
+
+    <div id="l5-modal" class="l5-modal" hidden>
+      <div class="l5-modal-backdrop" data-close-modal></div>
+      <section class="l5-modal-card" role="dialog" aria-modal="true" aria-labelledby="l5-modal-title">
+        <header><div><span id="l5-modal-class">RESTRICTED</span><h2 id="l5-modal-title">Document</h2></div><button type="button" data-close-modal aria-label="Close document">×</button></header>
+        <div id="l5-modal-body" class="l5-modal-body"></div>
+      </section>
+    </div>
+  </div>
+  <script src="lantern-config.js"></script>
+  <script src="lantern-auth.js"></script>
+</body>
+</html>
